@@ -127,15 +127,15 @@ def main():
         predicted_trick, confidence, top3 = predict_video(video_path, model, device, transform)
 
         # Format results
-        result_text = f"🛹 SKATEBOARD TRICK PREDICTION 🛹\n\n"
+        result_text = f" SKATEBOARD TRICK PREDICTION 🛹\n\n"
         result_text += f"Video: {os.path.basename(video_path)}\n\n"
-        result_text += f"🎯 PREDICTION: {predicted_trick}\n"
-        result_text += f"📊 CONFIDENCE: {confidence:.1%}\n\n"
-        result_text += f"🏆 TOP 3 PREDICTIONS:\n"
+        result_text += f" PREDICTION: {predicted_trick}\n"
+        result_text += f" CONFIDENCE: {confidence:.1%}\n\n"
+        result_text += f" TOP 3 PREDICTIONS:\n"
         for i, (trick, conf) in enumerate(top3, 1):
             result_text += f"{i}. {trick}: {conf:.1%}\n"
 
-        # Show result
+
         print("\n" + "=" * 50)
         print(result_text)
         print("=" * 50)
